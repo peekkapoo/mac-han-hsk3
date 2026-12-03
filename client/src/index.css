@@ -1,0 +1,147 @@
+@import "tailwindcss";
+
+:root,
+[data-theme="dark"] {
+  --bg-app: #070a0f;
+  --bg-surface: #0d121b;
+  --bg-elevated: #131b28;
+  --bg-subtle: #0a0f17;
+  --bg-hover: #172131;
+  --bg-dock: rgba(9, 13, 21, 0.86);
+  --border-subtle: rgba(148, 163, 184, 0.11);
+  --border-strong: rgba(56, 189, 248, 0.34);
+  --text-primary: #f1f5f9;
+  --text-secondary: #94a3b8;
+  --text-muted: #64748b;
+  --accent: #0ea5e9;
+  --accent-bright: #38bdf8;
+  --accent-deep: #0284c7;
+  --accent-soft: rgba(14, 165, 233, 0.12);
+  --accent-glow: rgba(14, 165, 233, 0.06);
+  --hanzi-stroke: #f1f5f9;
+  --hanzi-radical: #38bdf8;
+  --hanzi-outline: #1e293b;
+  --hanzi-draw: #2dd4bf;
+  --grid-line: rgba(56, 189, 248, 0.11);
+  --grid-diag: rgba(56, 189, 248, 0.06);
+  color-scheme: dark;
+}
+
+[data-theme="light"] {
+  --bg-app: #f4f7fa;
+  --bg-surface: #ffffff;
+  --bg-elevated: #f8fafc;
+  --bg-subtle: #edf2f7;
+  --bg-hover: #e6eef6;
+  --bg-dock: rgba(9, 13, 22, 0.9);
+  --border-subtle: rgba(15, 23, 42, 0.08);
+  --border-strong: rgba(2, 132, 199, 0.35);
+  --text-primary: #090d16;
+  --text-secondary: #475569;
+  --text-muted: #64748b;
+  --accent: #0284c7;
+  --accent-bright: #0369a1;
+  --accent-deep: #0369a1;
+  --accent-soft: rgba(2, 132, 199, 0.1);
+  --accent-glow: rgba(2, 132, 199, 0.04);
+  --hanzi-stroke: #090d16;
+  --hanzi-radical: #0284c7;
+  --hanzi-outline: #cbd5e1;
+  --hanzi-draw: #0d9488;
+  --grid-line: rgba(2, 132, 199, 0.14);
+  --grid-diag: rgba(2, 132, 199, 0.07);
+  color-scheme: light;
+}
+
+@layer base {
+  body {
+    font-family: "Plus Jakarta Sans", "Inter", system-ui, -apple-system, sans-serif;
+    background-color: var(--bg-app);
+    background-image: radial-gradient(circle at 50% -10%, var(--accent-glow), transparent 55%);
+    color: var(--text-primary);
+    letter-spacing: -0.01em;
+  }
+
+  h1, h2, h3, h4 {
+    letter-spacing: -0.025em;
+  }
+}
+
+.font-sans-sc {
+  font-family: "Noto Sans SC", "Plus Jakarta Sans", "Inter", sans-serif;
+}
+
+.font-kaiti {
+  font-family: "LXGW WenKai", "KaiTi", "STKaiti", "Noto Sans SC", sans-serif;
+}
+
+.font-brush {
+  font-family: "Ma Shan Zheng", "LXGW WenKai", cursive, sans-serif;
+}
+
+.font-ipa {
+  font-family: "Noto Sans", "Inter", system-ui, sans-serif;
+}
+
+.font-mono-num {
+  font-family: "JetBrains Mono", ui-monospace, monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+.ui-surface {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+}
+
+.ui-elevated {
+  background-color: var(--bg-elevated);
+  border: 1px solid var(--border-subtle);
+}
+
+.ui-subtle {
+  background-color: var(--bg-subtle);
+  border: 1px solid var(--border-subtle);
+}
+
+.floating-dock {
+  background-color: var(--bg-dock);
+  backdrop-filter: blur(22px) saturate(160%);
+  -webkit-backdrop-filter: blur(22px) saturate(160%);
+  border: 1px solid rgba(255, 255, 255, 0.11);
+  box-shadow:
+    0 20px 50px -12px rgba(0, 0, 0, 0.55),
+    0 0 0 1px rgba(14, 165, 233, 0.08);
+}
+
+.mizige-grid {
+  background-color: var(--bg-subtle);
+  background-image:
+    linear-gradient(to right, transparent 49.5%, var(--grid-line) 49.5%, var(--grid-line) 50.5%, transparent 50.5%),
+    linear-gradient(to bottom, transparent 49.5%, var(--grid-line) 49.5%, var(--grid-line) 50.5%, transparent 50.5%),
+    linear-gradient(45deg, transparent 49.5%, var(--grid-diag) 49.5%, var(--grid-diag) 50.5%, transparent 50.5%),
+    linear-gradient(-45deg, transparent 49.5%, var(--grid-diag) 49.5%, var(--grid-diag) 50.5%, transparent 50.5%);
+}
+
+.cool-callout {
+  background-color: var(--accent-soft);
+  border: 1px solid var(--border-strong);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(100, 116, 139, 0.28);
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(56, 189, 248, 0.45);
+}

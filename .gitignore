@@ -1,0 +1,8 @@
+node_modules/
+client/node_modules/
+client/dist/
+data/
+*.pdf
+*.tsbuildinfo
+.DS_Store
+Thumbs.db

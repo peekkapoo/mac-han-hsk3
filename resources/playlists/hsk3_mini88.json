@@ -1,0 +1,768 @@
+{
+  "id": "PL-zPyPe42IdOa6AEBJGuIlzy4t5VD7Hbr",
+  "title": "New HSK1 3.0 | New HSK Course 1 | 新HSK1",
+  "channel": "Mini88 - 迷你爸爸",
+  "url": "https://www.youtube.com/playlist?list=PL-zPyPe42IdOa6AEBJGuIlzy4t5VD7Hbr",
+  "videos": [
+    {
+      "position": 1,
+      "video_id": "WWzt_fbr4aY",
+      "title": "New HSK1 3.0 | Học phát âm tiếng Trung chuẩn 3.0 năm 2026 (21 Thanh mẫu)",
+      "duration": "1:30:04",
+      "hsk_level": 1,
+      "lesson_number": null,
+      "section_type": "phonetics",
+      "part_label": "21 Thanh mẫu"
+    },
+    {
+      "position": 2,
+      "video_id": "U65pWraaguU",
+      "title": "New HSK1 3.0 | Học phát âm tiếng Trung chuẩn 3.0 năm 2026 (Thanh điệu +18 vận mẫu)",
+      "duration": "1:29:33",
+      "hsk_level": 1,
+      "lesson_number": null,
+      "section_type": "phonetics",
+      "part_label": "Thanh điệu +18 vận mẫu"
+    },
+    {
+      "position": 3,
+      "video_id": "CdWs6JFTrlE",
+      "title": "New HSK1 3.0 | Học phát âm tiếng Trung chuẩn 3.0 năm 2026 (18 vận mẫu từ ian-ün)",
+      "duration": "1:27:31",
+      "hsk_level": 1,
+      "lesson_number": null,
+      "section_type": "phonetics",
+      "part_label": "18 vận mẫu từ ian-ün"
+    },
+    {
+      "position": 4,
+      "video_id": "Si5ULg7vcpQ",
+      "title": "New HSK1 3.0 | Bài 1. Xin chào AI Tiểu Ngữ | AI小语，你好!",
+      "duration": "1:46:02",
+      "hsk_level": 1,
+      "lesson_number": 1,
+      "section_type": "lesson",
+      "part_label": ""
+    },
+    {
+      "position": 5,
+      "video_id": "qlBY4dD0BOo",
+      "title": "New HSK1 3.0 | Bài 2. Tôi tên là Lý Văn | 我叫李文",
+      "duration": "1:46:54",
+      "hsk_level": 1,
+      "lesson_number": 2,
+      "section_type": "lesson",
+      "part_label": ""
+    },
+    {
+      "position": 6,
+      "video_id": "xLqq_PmZ72s",
+      "title": "New HSK1 3.0 | Bài 3. Tôi là người Trung Quốc | 我是中国人 (Bài khóa 1, 2)",
+      "duration": "1:40:27",
+      "hsk_level": 1,
+      "lesson_number": 3,
+      "section_type": "lesson",
+      "part_label": "Bài khóa 1, 2"
+    },
+    {
+      "position": 7,
+      "video_id": "QuHOfmCvTPw",
+      "title": "New HSK1 3.0 | Bài 3. Tôi là người Trung Quốc | 我是中国人 (Bài khóa 3)",
+      "duration": "38:02",
+      "hsk_level": 1,
+      "lesson_number": 3,
+      "section_type": "lesson",
+      "part_label": "Bài khóa 3"
+    },
+    {
+      "position": 8,
+      "video_id": "il91il5XVIU",
+      "title": "New HSK1 3.0 | Bài 4. Tôi có hai đứa con | 我有两个孩子 (Bài khóa 1)",
+      "duration": "1:06:57",
+      "hsk_level": 1,
+      "lesson_number": 4,
+      "section_type": "lesson",
+      "part_label": "Bài khóa 1"
+    },
+    {
+      "position": 9,
+      "video_id": "XpO0udvpPrA",
+      "title": "New HSK1 3.0 | Bài 4. Tôi có hai đứa con | 我有两个孩子 (Bài khóa 2+3)",
+      "duration": "51:45",
+      "hsk_level": 1,
+      "lesson_number": 4,
+      "section_type": "lesson",
+      "part_label": "Bài khóa 2+3"
+    },
+    {
+      "position": 10,
+      "video_id": "0Fuy2UBT220",
+      "title": "New HSK1 3.0 | Bài 5. Hôm nay anh được nghỉ | 今天我休息 (Bài khóa 1)",
+      "duration": "54:47",
+      "hsk_level": 1,
+      "lesson_number": 5,
+      "section_type": "lesson",
+      "part_label": "Bài khóa 1"
+    },
+    {
+      "position": 11,
+      "video_id": "cQfD6qP-5XA",
+      "title": "New HSK1 3.0 | Bài 5. Hôm nay anh được nghỉ | 今天我休息 (Bài khóa 2+3)",
+      "duration": "1:23:02",
+      "hsk_level": 1,
+      "lesson_number": 5,
+      "section_type": "lesson",
+      "part_label": "Bài khóa 2+3"
+    },
+    {
+      "position": 12,
+      "video_id": "FjwFTNNBY44",
+      "title": "New HSK1 3.0 | Bài 6. Số điện thoại của bạn là bao nhiêu | 你的手机号是多少 (Bài khóa 1+2)",
+      "duration": "1:21:02",
+      "hsk_level": 1,
+      "lesson_number": 6,
+      "section_type": "lesson",
+      "part_label": "Bài khóa 1+2"
+    },
+    {
+      "position": 13,
+      "video_id": "CxY4rmJIp6Q",
+      "title": "New HSK1 3.0 | Bài 6. Số điện thoại của bạn là bao nhiêu | 你的手机号是多少 (Bài khóa 3)",
+      "duration": "49:25",
+      "hsk_level": 1,
+      "lesson_number": 6,
+      "section_type": "lesson",
+      "part_label": "Bài khóa 3"
+    },
+    {
+      "position": 14,
+      "video_id": "J1qLA71MKrQ",
+      "title": "New HSK1 3.0 | Bài 7. Em tan làm lúc 6 rưỡi tối | 我晚上六点半下班 (Bài khóa 1)",
+      "duration": "52:49",
+      "hsk_level": 1,
+      "lesson_number": 7,
+      "section_type": "lesson",
+      "part_label": "Bài khóa 1"
+    },
+    {
+      "position": 15,
+      "video_id": "RIdWB_rCFDc",
+      "title": "New HSK1 3.0 | Bài 7. Em tan làm lúc 6 rưỡi tối | 我晚上六点半下班 (Bài khóa 2+3)",
+      "duration": "1:38:24",
+      "hsk_level": 1,
+      "lesson_number": 7,
+      "section_type": "lesson",
+      "part_label": "Bài khóa 2+3"
+    },
+    {
+      "position": 16,
+      "video_id": "xwPm4Tcuj9I",
+      "title": "New HSK1 3.0 | Bài 8. Bố tôi cũng làm việc ở bệnh viện | 我爸爸也在医院工作 (Bài khóa 1+2)",
+      "duration": "1:18:03",
+      "hsk_level": 1,
+      "lesson_number": 8,
+      "section_type": "lesson",
+      "part_label": "Bài khóa 1+2"
+    },
+    {
+      "position": 17,
+      "video_id": "t1g1YI15qAI",
+      "title": "New HSK1 3.0 | Bài 8. Bố tôi cũng làm việc ở bệnh viện | 我爸爸也在医院工作 (Bài khóa 3)",
+      "duration": "51:57",
+      "hsk_level": 1,
+      "lesson_number": 8,
+      "section_type": "lesson",
+      "part_label": "Bài khóa 3"
+    },
+    {
+      "position": 18,
+      "video_id": "LLVwnHrmUXc",
+      "title": "New HSK1 3.0 | Bài 9. Sáng mai tôi học ở trường | 我明天上午在学校学习 (Bài khóa 1)",
+      "duration": "39:25",
+      "hsk_level": 1,
+      "lesson_number": 9,
+      "section_type": "lesson",
+      "part_label": "Bài khóa 1"
+    },
+    {
+      "position": 19,
+      "video_id": "6cUHpsrljWU",
+      "title": "New HSK1 3.0 | Bài 9. Sáng mai tôi học ở trường | 我明天上午在学校学习 (Bài khóa 2+3)",
+      "duration": "1:20:37",
+      "hsk_level": 1,
+      "lesson_number": 9,
+      "section_type": "lesson",
+      "part_label": "Bài khóa 2+3"
+    },
+    {
+      "position": 20,
+      "video_id": "N1T-h3WxUjQ",
+      "title": "New HSK1 3.0 | Bài 10. Táo ở đây rẻ thật | 这儿的苹果真便宜 (Bài khóa 1+2)",
+      "duration": "1:30:03",
+      "hsk_level": 1,
+      "lesson_number": 10,
+      "section_type": "lesson",
+      "part_label": "Bài khóa 1+2"
+    },
+    {
+      "position": 21,
+      "video_id": "NfBJE7HZnus",
+      "title": "New HSK1 3.0 | Bài 10. Táo ở đây rẻ thật | 这儿的苹果真便宜 (Bài khóa 3)",
+      "duration": "49:11",
+      "hsk_level": 1,
+      "lesson_number": 10,
+      "section_type": "lesson",
+      "part_label": "Bài khóa 3"
+    },
+    {
+      "position": 22,
+      "video_id": "esJHKHt5sHw",
+      "title": "New HSK1 3.0 | Bài 11. Em đang học đại học | 我读大学呢 (Bài khóa 1)",
+      "duration": "34:10",
+      "hsk_level": 1,
+      "lesson_number": 11,
+      "section_type": "lesson",
+      "part_label": "Bài khóa 1"
+    },
+    {
+      "position": 23,
+      "video_id": "bug2hhg7R-k",
+      "title": "New HSK1 3.0 | Bài 11. Em đang học đại học | 我读大学呢 (Bài khóa 2+3)",
+      "duration": "1:25:31",
+      "hsk_level": 1,
+      "lesson_number": 11,
+      "section_type": "lesson",
+      "part_label": "Bài khóa 2+3"
+    },
+    {
+      "position": 24,
+      "video_id": "t-US9NFYzZQ",
+      "title": "New HSK1 3.0 | Bài 12. Hôm qua tuyết rơi rồi | 昨天下雪了 (Bài khóa 1+2)",
+      "duration": "1:17:08",
+      "hsk_level": 1,
+      "lesson_number": 12,
+      "section_type": "lesson",
+      "part_label": "Bài khóa 1+2"
+    },
+    {
+      "position": 25,
+      "video_id": "CZFeYWQSFD8",
+      "title": "New HSK1 3.0 | Bài 12. Hôm qua tuyết rơi rồi | 昨天下雪了 (Bài khóa 3)",
+      "duration": "57:29",
+      "hsk_level": 1,
+      "lesson_number": 12,
+      "section_type": "lesson",
+      "part_label": "Bài khóa 3"
+    },
+    {
+      "position": 26,
+      "video_id": "gTdmIZ1swZ8",
+      "title": "New HSK1 3.0 | Bài 13. Cho tôi một cốc trà | 请给我一杯茶 (Bài khóa 1)",
+      "duration": "45:48",
+      "hsk_level": 1,
+      "lesson_number": 13,
+      "section_type": "lesson",
+      "part_label": "Bài khóa 1"
+    },
+    {
+      "position": 27,
+      "video_id": "UEjvdjMvaSY",
+      "title": "New HSK1 3.0 | Bài 13. Cho tôi một cốc trà | 请给我一杯茶 (Bài khóa 2+3)",
+      "duration": "1:05:17",
+      "hsk_level": 1,
+      "lesson_number": 13,
+      "section_type": "lesson",
+      "part_label": "Bài khóa 2+3"
+    },
+    {
+      "position": 28,
+      "video_id": "48H6w5ytpQI",
+      "title": "New HSK1 3.0 | Bài 14. Mình đã xem một bộ phim | 我看了一个电影 (Bài khóa 1+2)",
+      "duration": "1:28:32",
+      "hsk_level": 1,
+      "lesson_number": 14,
+      "section_type": "lesson",
+      "part_label": "Bài khóa 1+2"
+    },
+    {
+      "position": 29,
+      "video_id": "z0MWpAl4jZI",
+      "title": "New HSK1 3.0 | Bài 14. Mình đã xem một bộ phim | 我看了一个电影 (Bài khóa 3)",
+      "duration": "34:36",
+      "hsk_level": 1,
+      "lesson_number": 14,
+      "section_type": "lesson",
+      "part_label": "Bài khóa 3"
+    },
+    {
+      "position": 30,
+      "video_id": "0fHcHwV0G6o",
+      "title": "New HSK1 3.0 | Bài 15. Gặp nhau ở sân bay Đại Hưng nhé | 大兴机场见 (Bài khóa 1)",
+      "duration": "36:18",
+      "hsk_level": 1,
+      "lesson_number": 15,
+      "section_type": "lesson",
+      "part_label": "Bài khóa 1"
+    },
+    {
+      "position": 31,
+      "video_id": "BqwWGA_y260",
+      "title": "New HSK1 3.0 | Bài 15. Gặp nhau ở sân bay Đại Hưng nhé | 大兴机场见 (Bài khóa 2,3)",
+      "duration": "1:33:58",
+      "hsk_level": 1,
+      "lesson_number": 15,
+      "section_type": "lesson",
+      "part_label": "Bài khóa 2,3"
+    },
+    {
+      "position": 32,
+      "video_id": "1Lpxo5RRKl8",
+      "title": "New HSK2 3.0 Bài 1. 她请我们吃了北京烤鸭 | Chị ấy đã mời chúng em ăn vịt quay Bắc Kinh (Bài khóa 1-3)",
+      "duration": "1:51:45",
+      "hsk_level": 2,
+      "lesson_number": 1,
+      "section_type": "lesson",
+      "part_label": "Bài khóa 1-3"
+    },
+    {
+      "position": 33,
+      "video_id": "MzlyN8H_fik",
+      "title": "New HSK2 3.0 Bài 1. 她请我们吃了北京烤鸭 | Chị ấy đã mời chúng em ăn vịt quay Bắc Kinh (Bài khóa 4)",
+      "duration": "40:45",
+      "hsk_level": 2,
+      "lesson_number": 1,
+      "section_type": "lesson",
+      "part_label": "Bài khóa 4"
+    },
+    {
+      "position": 34,
+      "video_id": "DVrB3mzs3Io",
+      "title": "New HSK2 3.0 Bài 2. 还是打车去北大吧 | Chúng ta vẫn nên gọi taxi đi Đai học Bắc Kinh nhé (Bài khóa 1,2)",
+      "duration": "1:04:46",
+      "hsk_level": 2,
+      "lesson_number": 2,
+      "section_type": "lesson",
+      "part_label": "Bài khóa 1,2"
+    },
+    {
+      "position": 35,
+      "video_id": "kMRoro8JKFE",
+      "title": "New HSK2 3.0 Bài 2. 还是打车去北大吧 | Chúng ta vẫn nên gọi taxi đi Đai học Bắc Kinh nhé (Bài khóa 3,4)",
+      "duration": "55:28",
+      "hsk_level": 2,
+      "lesson_number": 2,
+      "section_type": "lesson",
+      "part_label": "Bài khóa 3,4"
+    },
+    {
+      "position": 36,
+      "video_id": "Cjijkhn4F_A",
+      "title": "New HSK2 3.0 Bài 3. 我想去西安旅游 | Em muốn đi Tây An du lịch (Bài khóa 1)",
+      "duration": "36:02",
+      "hsk_level": 2,
+      "lesson_number": 3,
+      "section_type": "lesson",
+      "part_label": "Bài khóa 1"
+    },
+    {
+      "position": 37,
+      "video_id": "pfAZ1jMkTGo",
+      "title": "New HSK2 3.0 Bài 3. 我想去西安旅游 | Em muốn đi Tây An du lịch (Bài khóa 2,3,4)",
+      "duration": "1:33:35",
+      "hsk_level": 2,
+      "lesson_number": 3,
+      "section_type": "lesson",
+      "part_label": "Bài khóa 2,3,4"
+    },
+    {
+      "position": 38,
+      "video_id": "LzkK5NkPx7c",
+      "title": "New HSK2 3.0 Bài 4. 你穿红色的很好看 | Con mặc đồ màu đỏ rất đẹp (Bài khóa 1,2,3)",
+      "duration": "1:46:11",
+      "hsk_level": 2,
+      "lesson_number": 4,
+      "section_type": "lesson",
+      "part_label": "Bài khóa 1,2,3"
+    },
+    {
+      "position": 39,
+      "video_id": "DdRMgg4XPFw",
+      "title": "New HSK2 3.0 Bài 4. 你穿红色的很好看 | Con mặc đồ màu đỏ rất đẹp (Bài khóa 4)",
+      "duration": "37:32",
+      "hsk_level": 2,
+      "lesson_number": 4,
+      "section_type": "lesson",
+      "part_label": "Bài khóa 4"
+    },
+    {
+      "position": 40,
+      "video_id": "roLJqdv7zs8",
+      "title": "New HSK2 3.0 Bài 5. 第一次去中国朋友家 | Lần đầu đến thăm nhà bạn người Trung Quốc (Bài khóa 1+2)",
+      "duration": "1:22:31",
+      "hsk_level": 2,
+      "lesson_number": 5,
+      "section_type": "lesson",
+      "part_label": "Bài khóa 1+2"
+    },
+    {
+      "position": 41,
+      "video_id": "cxMLvuanz-E",
+      "title": "New HSK2 3.0 Bài 5. 第一次去中国朋友家 | Lần đầu đến thăm nhà bạn người Trung Quốc (Bài khóa 3+4)",
+      "duration": "1:21:00",
+      "hsk_level": 2,
+      "lesson_number": 5,
+      "section_type": "lesson",
+      "part_label": "Bài khóa 3+4"
+    },
+    {
+      "position": 42,
+      "video_id": "vUQ6j81w1J8",
+      "title": "New HSK2 3.0 Bài 6. 小雪，生日快乐 | Chúc mừng sinh nhật Tiểu Tuyết (Bài khóa 1)",
+      "duration": "37:21",
+      "hsk_level": 2,
+      "lesson_number": 6,
+      "section_type": "lesson",
+      "part_label": "Bài khóa 1"
+    },
+    {
+      "position": 43,
+      "video_id": "w67wF5zfKdU",
+      "title": "New HSK2 3.0 Bài 6. 小雪，生日快乐 | Chúc mừng sinh nhật Tiểu Tuyết (Bài khóa 2-4)",
+      "duration": "1:58:08",
+      "hsk_level": 2,
+      "lesson_number": 6,
+      "section_type": "lesson",
+      "part_label": "Bài khóa 2-4"
+    },
+    {
+      "position": 44,
+      "video_id": "NbdkkWZAR_Y",
+      "title": "New HSK2 3.0 Bài 7. 他篮球打得很好 | Bạn ấy chơi bóng rổ rất hay (Bài khóa 1-3)",
+      "duration": "1:49:02",
+      "hsk_level": 2,
+      "lesson_number": 7,
+      "section_type": "lesson",
+      "part_label": "Bài khóa 1-3"
+    },
+    {
+      "position": 45,
+      "video_id": "ET_jzJCIUJo",
+      "title": "New HSK1 3.0 | Luyện nghe 01 | Điền vào chỗ trống (Có đáp án)",
+      "duration": "3:44",
+      "hsk_level": 1,
+      "lesson_number": null,
+      "section_type": "listening",
+      "part_label": "Có đáp án"
+    },
+    {
+      "position": 46,
+      "video_id": "WA-JUY4R9Nk",
+      "title": "New HSK1 3.0 | Luyện nghe 02 | Điền vào chỗ trống (Có đáp án)",
+      "duration": "2:41",
+      "hsk_level": 1,
+      "lesson_number": null,
+      "section_type": "listening",
+      "part_label": "Có đáp án"
+    },
+    {
+      "position": 47,
+      "video_id": "qhBLmGltpkI",
+      "title": "New HSK1 3.0 | Luyện nghe 03 | Phân biệt Z-C-S (Có đáp án)",
+      "duration": "2:26",
+      "hsk_level": 1,
+      "lesson_number": null,
+      "section_type": "listening",
+      "part_label": "Có đáp án"
+    },
+    {
+      "position": 48,
+      "video_id": "Uv0XP5JK8d4",
+      "title": "New HSK2 3.0 Bài 7. 他篮球打得很好 | Bạn ấy chơi bóng rổ rất hay (Bài khóa 4)",
+      "duration": "36:31",
+      "hsk_level": 2,
+      "lesson_number": 7,
+      "section_type": "lesson",
+      "part_label": "Bài khóa 4"
+    },
+    {
+      "position": 49,
+      "video_id": "htR4aWCJdyA",
+      "title": "New HSK2 3.0 Bài 8. 虽然你忘了，但是我记得 | Mặc dù em quên, nhưng anh vẫn nhớ (Bài khóa 1, 2)",
+      "duration": "1:16:15",
+      "hsk_level": 2,
+      "lesson_number": 8,
+      "section_type": "lesson",
+      "part_label": "Bài khóa 1, 2"
+    },
+    {
+      "position": 50,
+      "video_id": "BrwCUyy6S7w",
+      "title": "New HSK2 3.0 Bài 8. 虽然你忘了，但是我记得 | Mặc dù em quên, nhưng anh vẫn nhớ (Bài khóa 3)",
+      "duration": "35:21",
+      "hsk_level": 2,
+      "lesson_number": 8,
+      "section_type": "lesson",
+      "part_label": "Bài khóa 3"
+    },
+    {
+      "position": 51,
+      "video_id": "2x-eq6aM8c8",
+      "title": "New HSK2 3.0 Bài 8. 虽然你忘了，但是我记得 | Mặc dù em quên, nhưng anh vẫn nhớ (Bài khóa 4)",
+      "duration": "30:33",
+      "hsk_level": 2,
+      "lesson_number": 8,
+      "section_type": "lesson",
+      "part_label": "Bài khóa 4"
+    },
+    {
+      "position": 52,
+      "video_id": "HW_IT7ZAw5I",
+      "title": "New HSK2 3.0 Bài 9. 我去买杯奶茶 | Em đi mua một cốc trà sữa (Bài khóa 1)",
+      "duration": "48:41",
+      "hsk_level": 2,
+      "lesson_number": 9,
+      "section_type": "lesson",
+      "part_label": "Bài khóa 1"
+    },
+    {
+      "position": 53,
+      "video_id": "aiWZdFFJsXQ",
+      "title": "New HSK2 3.0 Bài 9. 我去买杯奶茶 | Em đi mua một cốc trà sữa (Bài khóa 2-4)",
+      "duration": "2:02:05",
+      "hsk_level": 2,
+      "lesson_number": 9,
+      "section_type": "lesson",
+      "part_label": "Bài khóa 2-4"
+    },
+    {
+      "position": 54,
+      "video_id": "7yZiCarDD1c",
+      "title": "New HSK2 3.0 Bài 10. 就要考试了 | Sắp thi rồi (Bài khóa 1-3)",
+      "duration": "1:45:54",
+      "hsk_level": 2,
+      "lesson_number": 10,
+      "section_type": "lesson",
+      "part_label": "Bài khóa 1-3"
+    },
+    {
+      "position": 55,
+      "video_id": "wYxN23Gh_DE",
+      "title": "New HSK2 3.0 Bài 10. 就要考试了 | Sắp thi rồi (Bài khóa 4)",
+      "duration": "31:56",
+      "hsk_level": 2,
+      "lesson_number": 10,
+      "section_type": "lesson",
+      "part_label": "Bài khóa 4"
+    },
+    {
+      "position": 56,
+      "video_id": "L96t5gy4Gzo",
+      "title": "New HSK2 3.0 Bài 11. 我最喜欢吃中国菜 | Em thích ăn món Trung Quốc nhất (Bài khóa 1-2)",
+      "duration": "1:03:35",
+      "hsk_level": 2,
+      "lesson_number": 11,
+      "section_type": "lesson",
+      "part_label": "Bài khóa 1-2"
+    },
+    {
+      "position": 57,
+      "video_id": "BwyZVyNg6dQ",
+      "title": "New HSK2 3.0 Bài 11. 我最喜欢吃中国菜 | Em thích ăn món Trung Quốc nhất (Bài khóa 3-4)",
+      "duration": "1:13:43",
+      "hsk_level": 2,
+      "lesson_number": 11,
+      "section_type": "lesson",
+      "part_label": "Bài khóa 3-4"
+    },
+    {
+      "position": 58,
+      "video_id": "M4l1Sx21axk",
+      "title": "New HSK2 3.0 Bài 12. 这里比北京冷多了 | Ở đây lạnh hơn Bắc Kinh nhiều (Bài khóa 1)",
+      "duration": "41:20",
+      "hsk_level": 2,
+      "lesson_number": 12,
+      "section_type": "lesson",
+      "part_label": "Bài khóa 1"
+    },
+    {
+      "position": 59,
+      "video_id": "cFytBPMZibg",
+      "title": "New HSK2 3.0 Bài 12. 这里比北京冷多了 | Ở đây lạnh hơn Bắc Kinh nhiều (Bài khóa 2-4)",
+      "duration": "1:29:48",
+      "hsk_level": 2,
+      "lesson_number": 12,
+      "section_type": "lesson",
+      "part_label": "Bài khóa 2-4"
+    },
+    {
+      "position": 60,
+      "video_id": "fUyfqCVInwU",
+      "title": "New HSK2 3.0 Bài 13. 我们爱上中文课 | Chúng tôi yêu thích môn tiếng Trung Quốc (Bài khóa 1-3)",
+      "duration": "1:40:21",
+      "hsk_level": 2,
+      "lesson_number": 13,
+      "section_type": "lesson",
+      "part_label": "Bài khóa 1-3"
+    },
+    {
+      "position": 61,
+      "video_id": "6RvefgBE_xA",
+      "title": "New HSK2 3.0 Bài 13 P2+Bài 14.P1. 一个人过年多没意思啊 | Một mình đón năm mới thì thật vô vị (Bài khóa 1-2)",
+      "duration": "1:37:23",
+      "hsk_level": 2,
+      "lesson_number": 13,
+      "section_type": "lesson",
+      "part_label": "Bài khóa 1-2"
+    },
+    {
+      "position": 62,
+      "video_id": "VxSFv012KKw",
+      "title": "New HSK2 3.0. Bài 14.P2. 一个人过年多没意思啊 | Một mình đón năm mới thì thật vô vị (Bài khóa 3-4)",
+      "duration": "1:12:37",
+      "hsk_level": 2,
+      "lesson_number": 14,
+      "section_type": "lesson",
+      "part_label": "Bài khóa 3-4"
+    },
+    {
+      "position": 63,
+      "video_id": "mb5fRy3M9Ao",
+      "title": "New HSK2 3.0. Bài 15.P1. 我想再去一次中国 | Em muốn đi Trung Quốc một lần nữa (Bài khóa 1)",
+      "duration": "41:21",
+      "hsk_level": 2,
+      "lesson_number": 15,
+      "section_type": "lesson",
+      "part_label": "Bài khóa 1"
+    },
+    {
+      "position": 64,
+      "video_id": "s-CC_27RYuk",
+      "title": "New HSK2 3.0. Bài 15.P2. 我想再去一次中国 | Em muốn đi Trung Quốc một lần nữa (Bài khóa 2-4)",
+      "duration": "1:31:54",
+      "hsk_level": 2,
+      "lesson_number": 15,
+      "section_type": "lesson",
+      "part_label": "Bài khóa 2-4"
+    },
+    {
+      "position": 65,
+      "video_id": "0SPpaEjmPSM",
+      "title": "New HSK3 3.0. Bài 1.P1. 我们去机场接你们 | Anh chị sẽ đến sân bay đón các em (Bài khóa 1-3)",
+      "duration": "2:07:21",
+      "hsk_level": 3,
+      "lesson_number": 1,
+      "section_type": "lesson",
+      "part_label": "Bài khóa 1-3"
+    },
+    {
+      "position": 66,
+      "video_id": "elH_IQ6ZbjE",
+      "title": "New HSK3 3.0. Bài 1.P2. 我们去机场接你们 | Anh chị sẽ đến sân bay đón các em (Bài khóa 4)",
+      "duration": "51:06",
+      "hsk_level": 3,
+      "lesson_number": 1,
+      "section_type": "lesson",
+      "part_label": "Bài khóa 4"
+    },
+    {
+      "position": 67,
+      "video_id": "lHA0TqsQWjo",
+      "title": "New HSK3 3.0. Bài 2.P1. 你们想吃什么就点什么 | Các em muốn ăn món gì thì gọi món đó (Bài khóa 1-2)",
+      "duration": "1:11:17",
+      "hsk_level": 3,
+      "lesson_number": 2,
+      "section_type": "lesson",
+      "part_label": "Bài khóa 1-2"
+    },
+    {
+      "position": 68,
+      "video_id": "oU8vDpdH4z0",
+      "title": "New HSK3 3.0. Bài 2.P2. 你们想吃什么就点什么 | ACác em muốn ăn món gì thì gọi món đó (Bài khóa 3-4)",
+      "duration": "1:18:03",
+      "hsk_level": 3,
+      "lesson_number": 2,
+      "section_type": "lesson",
+      "part_label": "Bài khóa 3-4"
+    },
+    {
+      "position": 69,
+      "video_id": "8q7VEeh21fc",
+      "title": "New HSK3 3.0. Bài 3.P1. 这个小区挺好的 | Khu dân cư này khá tốt (Bài khóa 1)",
+      "duration": "50:18",
+      "hsk_level": 3,
+      "lesson_number": 3,
+      "section_type": "lesson",
+      "part_label": "Bài khóa 1"
+    },
+    {
+      "position": 70,
+      "video_id": "CUki56JyAWw",
+      "title": "New HSK3 3.0. Bài 3.P2. 这个小区挺好的 | Khu dân cư này khá tốt (Bài khóa 2-4)",
+      "duration": "1:47:15",
+      "hsk_level": 3,
+      "lesson_number": 3,
+      "section_type": "lesson",
+      "part_label": "Bài khóa 2-4"
+    },
+    {
+      "position": 71,
+      "video_id": "WVVgjN80xMM",
+      "title": "New HSK3 3.0. Bài 4.P1. 这家宾馆跟别的都不一样 | Khách sạn này không giống như những khách sạn khác (课文1-3)",
+      "duration": "2:01:36",
+      "hsk_level": 3,
+      "lesson_number": 4,
+      "section_type": "lesson",
+      "part_label": "课文1-3"
+    },
+    {
+      "position": 72,
+      "video_id": "xHLOrfa970Y",
+      "title": "New HSK3 3.0. Bài 4.P2. 这家宾馆跟别的都不一样 | Khách sạn này không giống như những khách sạn khác (课文4)",
+      "duration": "51:07",
+      "hsk_level": 3,
+      "lesson_number": 4,
+      "section_type": "lesson",
+      "part_label": "课文4"
+    },
+    {
+      "position": 73,
+      "video_id": "ZJ1kgoRsGWo",
+      "title": "New HSK3 3.0. Bài 5.P1. 这样的照片才好看 | Những bức ảnh như thế này mới đẹp (课文1-2)",
+      "duration": "1:13:40",
+      "hsk_level": 3,
+      "lesson_number": 5,
+      "section_type": "lesson",
+      "part_label": "课文1-2"
+    },
+    {
+      "position": 74,
+      "video_id": "SpC2NvEv71g",
+      "title": "New HSK3 3.0. Bài 5.P2. 这样的照片才好看 | Những bức ảnh như thế này mới đẹp (课文3-4)",
+      "duration": "1:24:01",
+      "hsk_level": 3,
+      "lesson_number": 5,
+      "section_type": "lesson",
+      "part_label": "课文3-4"
+    },
+    {
+      "position": 75,
+      "video_id": "0iaCvQprpqI",
+      "title": "New HSK3 3.0. Bài 6.P1. 高铁上还可以点外卖 | Trên tàu cao tốc vẫn có thể đặt đồ ăn giao tận nơi (课文1)",
+      "duration": "34:08",
+      "hsk_level": 3,
+      "lesson_number": 6,
+      "section_type": "lesson",
+      "part_label": "课文1"
+    },
+    {
+      "position": 76,
+      "video_id": "8-zCx3CrKXg",
+      "title": "New HSK3 3.0. Bài 6.P1. 高铁上还可以点外卖 | Trên tàu cao tốc vẫn có thể đặt đồ ăn giao tận nơi (课文2-4)",
+      "duration": "2:06:07",
+      "hsk_level": 3,
+      "lesson_number": 6,
+      "section_type": "lesson",
+      "part_label": "课文2-4"
+    }
+  ]
+}
